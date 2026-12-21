@@ -1,0 +1,42 @@
+:root {
+  /* Crisp White and Dark Brown (Espresso) palette */
+  --color-bg-canvas: #f5f1ed;
+  --color-bg-surface: #ffffff;
+  --color-bg-subtle: #efe8e1;
+  --color-bg-locked: #faf7f4;
+  --color-bg-accent-soft: #ebe1d7;
+
+  --color-header-bg: #2c1a0e;
+  --color-header-border: #1f1209;
+  --color-header-text: #ffffff;
+  --color-header-muted: #d9c9ba;
+
+  --color-border-subtle: #dfd5cc;
+  --color-border-strong: #bca896;
+  --color-border-accent: #5a3822;
+
+  --color-text-primary: #24160d;
+  --color-text-secondary: #593d2b;
+  --color-text-muted: #7a5f4c;
+
+  --color-accent: #3b2314;
+  --color-accent-hover: #26160c;
+  --color-accent-text: #ffffff;
+
+  --color-positive-bg: #edf4ee;
+  --color-positive-text: #22542b;
+  --color-neutral-bg: #f1e9e1;
+  --color-neutral-text: #593d2b;
+  --color-negative-bg: #f9ecea;
+  --color-negative-text: #852820;
+
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  --shadow-sm: 0 1px 3px rgba(44, 26, 14, 0.08);
+  --shadow-md: 0 6px 18px rgba(44, 26, 14, 0.1);
+  --shadow-paper: 0 12px 32px rgba(44, 26, 14, 0.16);
+}

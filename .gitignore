@@ -1,0 +1,56 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+
+# Python / uv / FastAPI backend
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+htmlcov/
+.coverage
+*.log
+
+# SQLite / local DB artifacts
+*.db
+*.sqlite
+*.sqlite3
+
+# Node / Vite / React frontend
+node_modules/
+frontend/dist/
+dist/
+build/
+.vite/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDE / OS artifacts
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local agent / media files
+.agents/
+*.mp3
+*.webm
+
+
+## personal files
+.agents/*
+Internshala - Final call.pdf
+problem-statement-understanding.md
+test.md
